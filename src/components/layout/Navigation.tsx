@@ -14,8 +14,9 @@ const DEFAULT_NAVIGATION = {
   loginText: 'Sign In',
   loginHref: '/login',
   navItems: [
-    { label: 'Hero', href: '#hero' },
+    { label: 'Home', href: '/' },
     { label: 'Features', href: '#features' },
+    { label: 'Pricing', href: '/pricing' },
   ],
 } as const;
 
