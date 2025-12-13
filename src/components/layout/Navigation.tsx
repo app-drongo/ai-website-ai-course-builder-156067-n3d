@@ -2,7 +2,7 @@
 
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, X, Sparkles, BookOpen } from 'lucide-react';
+import { Menu, X, Mail, BookOpen } from 'lucide-react';
 import { useState } from 'react';
 import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 
@@ -50,7 +50,7 @@ export default function Navigation(props: NavigationProps) {
           {/* Brand */}
           <div className="flex items-center space-x-2">
             <div className="bg-primary text-primary-foreground p-2 rounded-lg">
-              <Sparkles className="h-5 w-5" />
+              <Mail className="h-5 w-5" />
             </div>
             <div className="flex flex-col">
               <span
@@ -122,7 +122,7 @@ export default function Navigation(props: NavigationProps) {
                   <div className="flex items-center justify-between pb-6 border-b border-border">
                     <div className="flex items-center space-x-2">
                       <div className="bg-primary text-primary-foreground p-2 rounded-lg">
-                        <Sparkles className="h-4 w-4" />
+                        <Mail className="h-4 w-4" />
                       </div>
                       <div className="flex flex-col">
                         <span className="font-bold text-card-foreground" data-editable="brandName">
